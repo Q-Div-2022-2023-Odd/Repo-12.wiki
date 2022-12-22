@@ -1,5 +1,5 @@
 
- 02. GATHERING PERTINENT INFORMATION 
+  02. GATHERING PERTINENT INFORMATION 
 
  INTRODUCTION
 
@@ -49,4 +49,24 @@ A flour mill may produce single or multiple grades of finished flour from a give
 |3|Alexa(voice)|To sense or indicate|https://www.reliancedigital.in/medias/Amazon-Echo-dot-3-0-BK-Computer-Speaker-491431035-i-1-1200Wx1200H?context=bWFzdGVyfGltYWdlc3w3NjM2NHxpbWFnZS9qcGVnfGltYWdlcy9oYjUvaGY3LzkwNTk0NDcwNDYxNzQuanBnfGFlZjBlOTZkMzY4MmI0ZTBhMDMzZWRiMjM1MjE2OWYxYTFmZWMxMWJlNjY2YzI5Nzc4ODM0ZWU2MWNlYjY0ZjE
 |4|Alarm|To indicate after finishing the process|https://cdn5.vectorstock.com/i/1000x1000/03/84/alarm-bell-icon-vector-21810384.jpg
 |5|LED Bulbs|To indicate starting and completion of process|https://www.electronicscomp.com/image/cache/catalog/red-led-3mm-diffused-india-400x400.JPG
-|6|IR Sensors|TO indicate refill
+|6|IR Sensors|TO indicate refill of the grains|https://robu.in/wp-content/uploads/2016/01/IR-sensor-Module-2.jpg
+|7|Card Board|For outer look|https://5.imimg.com/data5/VI/AA/MY-2196349/corrugated-cardboard-sheet-500x500.jpg
+|8|Thin metal sheet|For outer look|https://i0.wp.com/makezine.com/wp-content/uploads/2015/06/m46_SB_SheetMetalFannedOut-1.jpg?fit=1200%2C900&ssl=1
+|9|D.C Generator|To provide electricity|https://www.elprocus.com/wp-content/uploads/What-is-a-DC-Generator-1.jpg
+|10|Battery|To provide electricity|https://m.media-amazon.com/images/I/61HWb-9fu5L._SL1500_.jpg
+
+1.1 Flour Mill Machine
+
+![image](https://user-images.githubusercontent.com/120443715/209135900-23f1359e-a289-4a58-b054-5043c2be3e29.png)
+
+1.2 Mechanism of flour mill machine
+
+
+
+
+
+
+
+
+
+
