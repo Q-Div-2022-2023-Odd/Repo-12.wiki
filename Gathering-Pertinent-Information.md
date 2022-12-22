@@ -1,5 +1,5 @@
 
-  02. GATHERING PERTINENT INFORMATION 
+##   02. GATHERING PERTINENT INFORMATION 
 
  INTRODUCTION
 
@@ -62,6 +62,11 @@ A flour mill may produce single or multiple grades of finished flour from a give
 1.2 Mechanism of flour mill machine
 
 
+![image](https://user-images.githubusercontent.com/120443715/209155296-99aa08af-b4f7-4441-8a4f-b10ec4e07bed.png)
+
+COMPONENTS
+
+1. Types of electric motors
 
 
 
