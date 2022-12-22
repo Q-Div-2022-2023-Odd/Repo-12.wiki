@@ -1,6 +1,7 @@
- # ### 02. GATHERING PERTINENT INFORMATION 
 
-## INTRODUCTION
+ 02. GATHERING PERTINENT INFORMATION 
+
+ INTRODUCTION
 
                                                                                                                                                            A flour mill may produce a single or multiple grades of finished flour from the milling of a given wheat or wheat mix. These finished flours are prepared by combining various flour streams that are produced at different stages of milling.
 
