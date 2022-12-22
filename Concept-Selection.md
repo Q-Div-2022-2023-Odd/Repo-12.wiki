@@ -50,3 +50,19 @@ B) Justifications for the scores given
 ||Use of |  1  |it is easy to use|
 ||cost|    4  |cheaper
 ||Installation|1|easily installed|
+
+Product Architecture
+
+
+3)Function Clustering
+![WhatsApp Image 2022-12-22 at 23 47 00](https://user-images.githubusercontent.com/119675014/209200282-783faeda-c8a8-48e6-bc00-e922599cc070.jpg)
+
+
+
+4)Subsystem List
+|Sl.No.|Subsystem|
+|-------|--------|
+|1|Motion|
+|2|Indication|
+|3|Control|
+
