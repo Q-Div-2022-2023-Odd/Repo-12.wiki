@@ -1,7 +1,7 @@
 
-##   02. GATHERING PERTINENT INFORMATION 
+# 01 . GATHERING PERTINENT INFORMATION 
 
- INTRODUCTION
+##  INTRODUCTION
 
                                                                                                                                                            A flour mill may produce a single or multiple grades of finished flour from the milling of a given wheat or wheat mix. These finished flours are prepared by combining various flour streams that are produced at different stages of milling.
 
@@ -40,7 +40,7 @@ A flour mill may produce single or multiple grades of finished flour from a give
 
 
 
-## Table1. Information collected by various sources.
+## Table 1. Information collected by various sources.
 
 |SL.NO|COMPONENTS OR PARTS USED|MECHANISM /WORKING PRINCIPLE|LINKS OF WEBSITES OF COMPONENTS USED|
 |-----|------------------------|----------------------------|------------------------------------|
@@ -55,18 +55,48 @@ A flour mill may produce single or multiple grades of finished flour from a give
 |9|D.C Generator|To provide electricity|https://www.elprocus.com/wp-content/uploads/What-is-a-DC-Generator-1.jpg
 |10|Battery|To provide electricity|https://m.media-amazon.com/images/I/61HWb-9fu5L._SL1500_.jpg
 
-1.1 Flour Mill Machine
+## 1.1 Flour Mill Machine
 
 ![image](https://user-images.githubusercontent.com/120443715/209135900-23f1359e-a289-4a58-b054-5043c2be3e29.png)
 
-1.2 Mechanism of flour mill machine
+##  1.2 Mechanism of flour mill machine.
 
 
 ![image](https://user-images.githubusercontent.com/120443715/209155296-99aa08af-b4f7-4441-8a4f-b10ec4e07bed.png)
 
-COMPONENTS
+## COMPONENTS
 
-1. Types of electric motors
+## 1. Types of electric motors
+
+An electric motor is a electrical machine that converts electrical energy into mechanical energy. There are mainly three types of motors AC Motors, DC Motors, Special Motors. Most electric motors operate through the interaction between the motors magnetic field and electric current in a wire winding to generate force in the form of torque applied on the motors shaft. Electric motors provide linear and rotatory force. An electric generator is mechanically identical to an electric motor, but operates with a reversed flow of power, converting mechanical energy into electrical energy.
+
+
+![image](https://user-images.githubusercontent.com/120443715/209157399-a11b7622-7fd2-4af8-a1cf-709f548f5c5e.png)
+
+
+##  2. Types of electric batteries 
+                                                                                                                                                        An electric battery is a source of electric power consisting of one or more electrochemical cells with external connections  for powering electrical devices.
+When a battery is supplying power, its positive terminal is the cathode and its negative terminal is the anode The terminal marked negative is the source of electrons that will flow through an external electric circuit to the positive terminal. When a battery is connected to an external electric load, a redox reaction converts high-energy reactants to lower-energy products, and the free-energy difference is delivered to the external circuit as electrical energy.
+
+
+![image](https://user-images.githubusercontent.com/120443715/209160937-fc21b5d7-5fcf-46f5-b014-410176ab4268.png)
+
+##  3. Types of electric sensors
+
+
+A sensor is defined as a device or a module that helps to detect any changes in physical quantity like pressure, force or electrical quantity like current or any other form of energy. After observing the changes, sensor sends the detected input to a microcontroller or microprocessor .Finally, a sensor produces a readable output signal, which can be either optical, electrical, or any form of signal that corresponds to change in input signal. In any measurement system, sensors play a major role. In fact, sensors are the first element in the block diagram of measurement system, which comes in direct contact with the variables to produce a valid output.
+
+
+![image](https://user-images.githubusercontent.com/120443715/209161843-a629166f-7bf1-48a9-aeb9-bbdd9d9c132e.png)
+
+
+ ### BOOKS
+
+## BIBLIOGRAPHIC INFORMATION 
+
+1. Author Name:
+
+
 
 
 
