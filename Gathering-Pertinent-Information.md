@@ -1,11 +1,12 @@
- 02. GATHERING PERTINENT INFORMATION 
+ # ### 02. GATHERING PERTINENT INFORMATION 
 
-INTODUCTION
+## INTRODUCTION
+
                                                                                                                                                            A flour mill may produce a single or multiple grades of finished flour from the milling of a given wheat or wheat mix. These finished flours are prepared by combining various flour streams that are produced at different stages of milling.
 
 A flour mill may produce single or multiple grades of finished flour from a given wheat or wheat mix. Individual flour streams exhibit variable composition and processing quality (Table 3). Flour millers may combine all flour streams to produce ‘straight-run’ or ‘straight-grade’ flour. A more complex alternative is to produce several flours with different properties by judicious blending of streams. This is known as ‘divide’ or ‘split-run’ milling and allows millers with demanding clients to increase return by closely targeting specific processing requirements. The whitest, most bran-free, reduction flours may be combined to produce highly refined ‘patent’ flour, often marketed as household flour. Remaining patent flour, when blended with early break flours, gives a strong bakery flour of high protein content. Late break flour, late reduction flour, and bran finisher flour are heavily contaminated by bran and make up lower-quality ‘clear’ flour.
 
-IMPORTANCE OF FLOUR MILL
+## IMPORTANCE OF FLOUR MILL
 
 * The flour mill is also useful in grinding not just wheat but also other grains like maize, rice, spices and nuts. It helps to save a lot of time and to grind wheat finely or coarsely according to individual requirements. 
 
@@ -16,3 +17,35 @@ IMPORTANCE OF FLOUR MILL
 
 * It breaks down the grain into smaller parts and separates them. Our flour mills in India manifest top class machinery, best-operating systems, Quality Control and inspection and a dedicated team. 
 
+## PRINCIPLE OF FLOUR MILL MACHINE
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+## Table1. Information collected by various sources.
+
+|SL.NO|COMPONENTS OR PARTS USED|MECHANISM /WORKING PRINCIPLE|LINKS OF WEBSITES OF COMPONENTS USED|
+|-----|------------------------|----------------------------|------------------------------------|
+|1|Switch|For switching on | https://cdn.shopify.com/s/files/1/0262/6564/9240/products/Copy-Of-6A-250V-Ac-Spst-On-Off-Rocker-Switch3_800x.jpg?v=1635075531
+|2|D.C Motor|Rotation and reduction of power supply|https://www.electronicscomp.com/image/cache/catalog/dc-geared-motor-center-shaft-white-gearbox-400x400.jpg
+|3|Alexa(voice)|To sense or indicate|https://www.reliancedigital.in/medias/Amazon-Echo-dot-3-0-BK-Computer-Speaker-491431035-i-1-1200Wx1200H?context=bWFzdGVyfGltYWdlc3w3NjM2NHxpbWFnZS9qcGVnfGltYWdlcy9oYjUvaGY3LzkwNTk0NDcwNDYxNzQuanBnfGFlZjBlOTZkMzY4MmI0ZTBhMDMzZWRiMjM1MjE2OWYxYTFmZWMxMWJlNjY2YzI5Nzc4ODM0ZWU2MWNlYjY0ZjE
+|4|Alarm|To indicate after finishing the process|https://cdn5.vectorstock.com/i/1000x1000/03/84/alarm-bell-icon-vector-21810384.jpg
+|5|LED Bulbs|To indicate starting and completion of process|https://www.electronicscomp.com/image/cache/catalog/red-led-3mm-diffused-india-400x400.JPG
+|6|IR Sensors|TO indicate refill
