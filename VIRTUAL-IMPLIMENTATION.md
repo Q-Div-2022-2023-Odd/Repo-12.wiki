@@ -7,8 +7,7 @@
 ### CONTROL
 ![image](https://user-images.githubusercontent.com/119675014/213661770-0d30c42a-f0bc-4f00-b594-9adb8fe20dc3.png)
 ### COMPLETE CIRCUIT
-![image](https://user-images.githubusercontent.com/119675014/213662051-f8aade97-6759-4230-9dbe-c9313ddb6172.png)
-![image](https://user-images.githubusercontent.com/119675014/213662229-df1aa32a-1749-4255-ad31-175441a3be9d.png)
+
 
 
 
