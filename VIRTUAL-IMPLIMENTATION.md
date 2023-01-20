@@ -1,3 +1,25 @@
+#6.2 Circuit
+## 6.2.1 Circuit diagram
+### MOTION
+![image](https://user-images.githubusercontent.com/119675014/213661265-de7ade94-7386-4d10-bef1-b95e795c1b26.png)
+### INDICATION
+![image](https://user-images.githubusercontent.com/119675014/213661572-3cb7325c-2ad7-492b-9faa-c3602dee46fa.png)
+### CONTROL
+![image](https://user-images.githubusercontent.com/119675014/213661770-0d30c42a-f0bc-4f00-b594-9adb8fe20dc3.png)
+### COMPLETE CIRCUIT
+![image](https://user-images.githubusercontent.com/119675014/213662051-f8aade97-6759-4230-9dbe-c9313ddb6172.png)
+![image](https://user-images.githubusercontent.com/119675014/213662229-df1aa32a-1749-4255-ad31-175441a3be9d.png)
+
+
+
+
+
+
+
+
+
+
+
 # Bill of materials
 ## MOTION
 
