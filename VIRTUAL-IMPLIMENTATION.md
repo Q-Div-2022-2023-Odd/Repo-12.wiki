@@ -1,14 +1,5 @@
 
 
-
-### Parts
-![image](https://user-images.githubusercontent.com/119675014/213669252-33dfee3b-fafe-4df7-927c-a91dd3287ca9.png)
-![image](https://user-images.githubusercontent.com/119675014/213669345-dea27355-9f7f-42ea-81ee-20b0d746dd22.png)
-![image](https://user-images.githubusercontent.com/119675014/213669533-95e9f60f-2619-408e-bb04-4b2df78d134b.png)
-![image](https://user-images.githubusercontent.com/119675014/213669682-455dea55-2b23-4bc5-b127-30a650911c21.png)
-
-
-
 #6.2 Circuit
 ## 6.2.1 Circuit diagram
 ### MOTION
