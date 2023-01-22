@@ -1,4 +1,9 @@
 
+![image](https://user-images.githubusercontent.com/120443715/213913491-df776cb0-0af9-401b-8492-0f38fb8b546e.png)
+
+
+
+
 
 #6.2 Circuit
 ## 6.2.1 Circuit diagram
