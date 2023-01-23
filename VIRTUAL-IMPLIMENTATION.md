@@ -1,6 +1,11 @@
 
+INDICATION
+
 ![image](https://user-images.githubusercontent.com/120443715/213913491-df776cb0-0af9-401b-8492-0f38fb8b546e.png)
 
+CONTROL
+
+![image](https://user-images.githubusercontent.com/120443715/214080788-f5beea52-a80d-4b92-9a32-89e9c4eca931.png)
 
 
 
